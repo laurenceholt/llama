@@ -1,0 +1,93 @@
+[
+  {
+    "id": "parare",
+    "lemma": "parāre",
+    "conjugation": "1st",
+    "stem": "parā-",
+    "forms": {
+      "sg": {
+        "1": { "full": "páro", "ending": "ō" },
+        "2": { "full": "párās", "ending": "s" },
+        "3": { "full": "párat", "ending": "t" }
+      },
+      "pl": {
+        "1": { "full": "parāmus", "ending": "mus" },
+        "2": { "full": "parātis", "ending": "tis" },
+        "3": { "full": "párant", "ending": "nt" }
+      }
+    }
+  },
+  {
+    "id": "habere",
+    "lemma": "habēre",
+    "conjugation": "2nd",
+    "stem": "habē-",
+    "forms": {
+      "sg": {
+        "1": { "full": "hábeō", "ending": "ō" },
+        "2": { "full": "hábēs", "ending": "s" },
+        "3": { "full": "hábet", "ending": "t" }
+      },
+      "pl": {
+        "1": { "full": "habēmus", "ending": "mus" },
+        "2": { "full": "habētis", "ending": "tis" },
+        "3": { "full": "hábent", "ending": "nt" }
+      }
+    }
+  },
+  {
+    "id": "mittere",
+    "lemma": "míttere",
+    "conjugation": "3rd",
+    "stem": "mitt-",
+    "forms": {
+      "sg": {
+        "1": { "full": "míttō", "ending": "ō" },
+        "2": { "full": "míttis", "ending": "is" },
+        "3": { "full": "míttit", "ending": "it" }
+      },
+      "pl": {
+        "1": { "full": "míttimus", "ending": "imus" },
+        "2": { "full": "míttitis", "ending": "itis" },
+        "3": { "full": "míttunt", "ending": "unt" }
+      }
+    }
+  },
+  {
+    "id": "iacere_io",
+    "lemma": "iácere",
+    "conjugation": "3rd",
+    "subtype": "-iō",
+    "stem": "iaci-",
+    "forms": {
+      "sg": {
+        "1": { "full": "iáciō", "ending": "ō" },
+        "2": { "full": "iácis", "ending": "s" },
+        "3": { "full": "iácit", "ending": "t" }
+      },
+      "pl": {
+        "1": { "full": "iácimus", "ending": "mus" },
+        "2": { "full": "iácitis", "ending": "tis" },
+        "3": { "full": "iáciunt", "ending": "unt" }
+      }
+    }
+  },
+  {
+    "id": "audire",
+    "lemma": "audīre",
+    "conjugation": "4th",
+    "stem": "audī-",
+    "forms": {
+      "sg": {
+        "1": { "full": "aúdiō", "ending": "ō" },
+        "2": { "full": "aúdis", "ending": "s" },
+        "3": { "full": "aúdit", "ending": "t" }
+      },
+      "pl": {
+        "1": { "full": "audīmus", "ending": "mus" },
+        "2": { "full": "audītis", "ending": "tis" },
+        "3": { "full": "aúdiunt", "ending": "unt" }
+      }
+    }
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "puella",
+    "lemma": "puella",
+    "declension": "1st",
+    "gender": "f",
+    "stem": "puell-",
+    "forms": {
+      "sg": {
+        "nom": { "full": "puélla", "ending": "a" },
+        "gen": { "full": "puéllae", "ending": "ae" },
+        "dat": { "full": "puéllae", "ending": "ae" },
+        "acc": { "full": "puéllam", "ending": "am" },
+        "abl": { "full": "puéllā", "ending": "ā" },
+        "voc": { "full": "puélla", "ending": "a" }
+      },
+      "pl": {
+        "nom": { "full": "puéllae", "ending": "ae" },
+        "gen": { "full": "puellārum", "ending": "ārum" },
+        "dat": { "full": "puéllīs", "ending": "īs" },
+        "acc": { "full": "puéllās", "ending": "ās" },
+        "abl": { "full": "puéllīs", "ending": "īs" },
+        "voc": { "full": "puéllae", "ending": "ae" }
+      }
+    }
+  },
+  {
+    "id": "servus",
+    "lemma": "servus",
+    "declension": "2nd",
+    "gender": "m",
+    "stem": "serv-",
+    "forms": {
+      "sg": {
+        "nom": { "full": "sérvus", "ending": "us" },
+        "gen": { "full": "sérvī", "ending": "ī" },
+        "dat": { "full": "sérvō", "ending": "ō" },
+        "acc": { "full": "sérvum", "ending": "um" },
+        "abl": { "full": "sérvō", "ending": "ō" },
+        "voc": { "full": "sérve", "ending": "e" }
+      },
+      "pl": {
+        "nom": { "full": "sérvī", "ending": "ī" },
+        "gen": { "full": "servōrum", "ending": "ōrum" },
+        "dat": { "full": "sérvīs", "ending": "īs" },
+        "acc": { "full": "sérvōs", "ending": "ōs" },
+        "abl": { "full": "sérvīs", "ending": "īs" },
+        "voc": { "full": "sérvī", "ending": "ī" }
+      }
+    }
+  },
+  {
+    "id": "puer",
+    "lemma": "puer",
+    "declension": "2nd",
+    "gender": "m",
+    "stem": "puer-",
+    "forms": {
+      "sg": {
+        "nom": { "full": "púer", "ending": "" },
+        "gen": { "full": "púerī", "ending": "ī" },
+        "dat": { "full": "púerō", "ending": "ō" },
+        "acc": { "full": "púerum", "ending": "um" },
+        "abl": { "full": "púerō", "ending": "ō" },
+        "voc": { "full": "púer", "ending": "" }
+      },
+      "pl": {
+        "nom": { "full": "púerī", "ending": "ī" },
+        "gen": { "full": "puerōrum", "ending": "ōrum" },
+        "dat": { "full": "púerīs", "ending": "īs" },
+        "acc": { "full": "púerōs", "ending": "ōs" },
+        "abl": { "full": "púerīs", "ending": "īs" },
+        "voc": { "full": "púerī", "ending": "ī" }
+      }
+    }
+  },
+  {
+    "id": "ager",
+    "lemma": "ager",
+    "declension": "2nd",
+    "gender": "m",
+    "stem": "agr-",
+    "forms": {
+      "sg": {
+        "nom": { "full": "áger", "ending": "" },
+        "gen": { "full": "ágrī", "ending": "ī" },
+        "dat": { "full": "ágrō", "ending": "ō" },
+        "acc": { "full": "ágrum", "ending": "um" },
+        "abl": { "full": "ágrō", "ending": "ō" },
+        "voc": { "full": "áger", "ending": "" }
+      },
+      "pl": {
+        "nom": { "full": "ágrī", "ending": "ī" },
+        "gen": { "full": "agrōrum", "ending": "ōrum" },
+        "dat": { "full": "ágrīs", "ending": "īs" },
+        "acc": { "full": "ágrōs", "ending": "ōs" },
+        "abl": { "full": "ágrīs", "ending": "īs" },
+        "voc": { "full": "ágrī", "ending": "ī" }
+      }
+    }
+  },
+  {
+    "id": "pater",
+    "lemma": "pater",
+    "declension": "3rd",
+    "gender": "m",
+    "stem": "patr-",
+    "forms": {
+      "sg": {
+        "nom": { "full": "páter", "ending": "" },
+        "gen": { "full": "pátris", "ending": "is" },
+        "dat": { "full": "pátrī", "ending": "ī" },
+        "acc": { "full": "pátrem", "ending": "em" },
+        "abl": { "full": "pátre", "ending": "e" },
+        "voc": { "full": "páter", "ending": "" }
+      },
+      "pl": {
+        "nom": { "full": "pátrēs", "ending": "ēs" },
+        "gen": { "full": "pátrum", "ending": "um" },
+        "dat": { "full": "pátribus", "ending": "ibus" },
+        "acc": { "full": "pátrēs", "ending": "ēs" },
+        "abl": { "full": "pátribus", "ending": "ibus" },
+        "voc": { "full": "pátrēs", "ending": "ēs" }
+      }
+    }
+  },
+  {
+    "id": "vox",
+    "lemma": "vox",
+    "declension": "3rd",
+    "gender": "f",
+    "stem": "voc-",
+    "forms": {
+      "sg": {
+        "nom": { "full": "vōx", "ending": "" },
+        "gen": { "full": "vṓcis", "ending": "is" },
+        "dat": { "full": "vṓcī", "ending": "ī" },
+        "acc": { "full": "vṓcem", "ending": "em" },
+        "abl": { "full": "vṓce", "ending": "e" },
+        "voc": { "full": "vōx", "ending": "" }
+      },
+      "pl": {
+        "nom": { "full": "vṓcēs", "ending": "ēs" },
+        "gen": { "full": "vṓcum", "ending": "um" },
+        "dat": { "full": "vṓcibus", "ending": "ibus" },
+        "acc": { "full": "vṓcēs", "ending": "ēs" },
+        "abl": { "full": "vṓcibus", "ending": "ibus" },
+        "voc": { "full": "vṓcēs", "ending": "ēs" }
+      }
+    }
+  }
+]
